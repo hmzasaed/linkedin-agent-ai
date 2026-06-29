@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LinkedMind AI - Production-Ready LinkedIn Agentic AI Platform
 
 ## 🚀 Overview
@@ -364,3 +365,6 @@ For issues and questions, please create an issue on GitHub.
 - [ ] Advanced analytics dashboard
 - [ ] Bulk operations
 - [ ] LinkedIn hashtag trends analysis
+=======
+# linkedin-agent-ai
+>>>>>>> cffb5609f5817292164b2b89f38edafc39081531
