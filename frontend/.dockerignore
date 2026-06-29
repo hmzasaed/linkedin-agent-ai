@@ -1,0 +1,16 @@
+# .dockerignore for frontend
+node_modules
+.next
+.git
+.gitignore
+README.md
+.env.local
+.env.*.local
+coverage
+.DS_Store
+npm-debug.log
+yarn-error.log
+.vscode
+.idea
+*.swp
+*.swo

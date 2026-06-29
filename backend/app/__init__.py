@@ -1,0 +1,1 @@
+"""LinkedMind AI Backend Application"""
